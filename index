@@ -33,7 +33,7 @@
 
   /* ---- HEADER ---- */
   header {
-    background-color: var(--ink);
+    background-color: var(--warm-navy);
     color: var(--cream);
     text-align: center;
     padding: 80px 40px 60px;
